@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=15">
+  <link rel="stylesheet" href="css/styles.css?v=16">
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
@@ -30,7 +30,7 @@
         <a href="#uniway" class="nav-link">UniWay</a>
         <a href="#mi-equipo" class="nav-link">Mi equipo</a>
         <a href="#liderazgo" class="nav-link">Liderazgo</a>
-        <a href="#idea-negocio" class="nav-link">Idea de negocio</a>
+        <a href="#idea-negocio" class="nav-link">Plan de empresa</a>
         <a href="#reflexion" class="nav-link">Reflexión</a>
       </nav>
     </div>
@@ -939,6 +939,7 @@
           <span class="section-num">06</span>
           <h2>Idea de negocio</h2>
           <p>Fase 1 del proyecto, con Maite. Aquí está todo el camino: de una lluvia de ideas a Vibra, nuestras velas con un mensaje escondido que solo aparece cuando la vela se usa.</p>
+          <nav class="phase-nav" aria-label="Fases del plan de empresa"><a href="#idea-negocio" aria-current="location">Fase 1 · Idea</a><a href="#fase-2">Fase 2 · Entorno</a><a href="#fase-3">Fase 3 · Cliente</a><a href="#fase-4">Fase 4 · Validación</a></nav>
         </div>
 
         <!-- Pestañas -->
@@ -1433,11 +1434,680 @@
       </div>
     </section>
 
-    <!-- ============ 7. REFLEXIÓN ============ -->
-    <section id="reflexion" class="section">
+    <!-- ============ 7. FASE 2: ENTORNO Y ESTRATEGIA ============ -->
+    <section id="fase-2" class="section">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-num">07</span>
+          <h2>Entorno y estrategia</h2>
+          <p>Fase 2, con Maite. Antes de lanzar Vibra miramos lo que pasa a nuestro alrededor: las noticias y las normas (PESTEL), la competencia (Porter) y lo que tenemos a favor y en contra (DAFO). Con eso y la encuesta rehicimos el lienzo.</p>
+          <nav class="phase-nav" aria-label="Fases del plan de empresa"><a href="#idea-negocio">Fase 1 · Idea</a><a href="#fase-2" aria-current="location">Fase 2 · Entorno</a><a href="#fase-3">Fase 3 · Cliente</a><a href="#fase-4">Fase 4 · Validación</a></nav>
+        </div>
+
+        <div class="tabs itabs reveal" role="tablist" aria-label="Partes de la fase 2">
+          <button type="button" class="itab is-active" role="tab" id="f2tab-pestel" aria-controls="f2p-pestel" data-sw-btn="f2" data-key="pestel">PESTEL</button>
+          <button type="button" class="itab" role="tab" id="f2tab-porter" aria-controls="f2p-porter" data-sw-btn="f2" data-key="porter">Porter</button>
+          <button type="button" class="itab" role="tab" id="f2tab-dafo" aria-controls="f2p-dafo" data-sw-btn="f2" data-key="dafo">DAFO y estrategias</button>
+          <button type="button" class="itab" role="tab" id="f2tab-mercado" aria-controls="f2p-mercado" data-sw-btn="f2" data-key="mercado">Mercado y nicho</button>
+          <button type="button" class="itab" role="tab" id="f2tab-lienzo" aria-controls="f2p-lienzo" data-sw-btn="f2" data-key="lienzo">Lienzo v1</button>
+        </div>
+
+        <!-- PESTEL -->
+        <div class="ipanel" id="f2p-pestel" role="tabpanel" aria-labelledby="f2tab-pestel" data-sw-panel="f2" data-key="pestel">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>Análisis PESTEL</h3>
+              <p class="idea-hint">Elige un factor.</p>
+            </header>
+            <p class="idea-intro">Buscamos noticias de cada factor y nos preguntamos cómo le afectaba a una marca de velas que empieza en Málaga.</p>
+            <div class="motivo-layout">
+              <div class="motivo-btns" role="tablist" aria-label="Factores del PESTEL">
+                <button type="button" class="motivo-btn is-active" role="tab" id="pestel-pol" aria-controls="pestelp-pol" data-sw-btn="pestel" data-key="pol"><b>Político</b><span>Ayudas para empezar</span></button>
+                <button type="button" class="motivo-btn" role="tab" id="pestel-eco" aria-controls="pestelp-eco" data-sw-btn="pestel" data-key="eco"><b>Económico</b><span>Luz, materiales y bolsillo</span></button>
+                <button type="button" class="motivo-btn" role="tab" id="pestel-soc" aria-controls="pestelp-soc" data-sw-btn="pestel" data-key="soc"><b>Sociocultural</b><span>Velas para leer y estudiar</span></button>
+                <button type="button" class="motivo-btn" role="tab" id="pestel-tec" aria-controls="pestelp-tec" data-sw-btn="pestel" data-key="tec"><b>Tecnológico</b><span>Vender sin local</span></button>
+                <button type="button" class="motivo-btn" role="tab" id="pestel-ecl" aria-controls="pestelp-ecl" data-sw-btn="pestel" data-key="ecl"><b>Ecológico</b><span>Envases y calor</span></button>
+                <button type="button" class="motivo-btn" role="tab" id="pestel-leg" aria-controls="pestelp-leg" data-sw-btn="pestel" data-key="leg"><b>Legal</b><span>Normas y marca</span></button>
+              </div>
+              <div class="motivo-panels">
+                <div class="motivo-panel" id="pestelp-pol" role="tabpanel" aria-labelledby="pestel-pol" data-sw-panel="pestel" data-key="pol">
+                  <p>Tenemos ayudas como la tarifa plana de autónomos, la Cuota Cero de Andalucía y las subvenciones de Promálaga, y asesoramiento gratis en Andalucía Emprende. Eso sí, hay que llevar bien las cuentas y justificar las ayudas.</p>
+                </div>
+                <div class="motivo-panel" id="pestelp-eco" role="tabpanel" aria-labelledby="pestel-eco" data-sw-panel="pestel" data-key="eco">
+                  <p>La subida de la luz y de los materiales encarece la fabricación, y con el coste de vida los jóvenes tienen menos dinero para gastar. Por eso fabricaremos por tandas, controlaremos los gastos y mantendremos precios asequibles.</p>
+                </div>
+                <div class="motivo-panel" id="pestelp-soc" role="tabpanel" aria-labelledby="pestel-soc" data-sw-panel="pestel" data-key="soc">
+                  <p>Cada vez está más de moda encender una vela para leer, estudiar o crear buen ambiente. También se valoran lo artesanal y lo ecológico, que encaja con nuestra cera de soja y nuestra mecha de algodón.</p>
+                </div>
+                <div class="motivo-panel" id="pestelp-tec" role="tabpanel" aria-labelledby="pestel-tec" data-sw-panel="pestel" data-key="tec">
+                  <p>Con las redes y una tienda online podemos vender en toda España sin tener local. Y con herramientas gratis como Canva y CapCut podemos hacer los vídeos para darnos a conocer.</p>
+                </div>
+                <div class="motivo-panel" id="pestelp-ecl" role="tabpanel" aria-labelledby="pestel-ecl" data-sw-panel="pestel" data-key="ecl">
+                  <p>Las nuevas normas de envases empujan a usar vidrio y cartón reciclables. Y hay que tener cuidado con el calor de Málaga, que puede deformar las velas: tendremos que guardarlas en un sitio fresco.</p>
+                </div>
+                <div class="motivo-panel" id="pestelp-leg" role="tabpanel" aria-labelledby="pestel-leg" data-sw-panel="pestel" data-key="leg">
+                  <p>Para vender velas hay que cumplir las normas de seguridad, indicar los alérgenos y poner las advertencias. En la web hacen falta el aviso legal y la protección de datos. Y podemos registrar la marca Vibra para que nadie use el nombre.</p>
+                </div>
+              </div>
+            </div>
+            <div class="source-links">
+              <a class="btn-source" href="assets/img/f2-pestel-politico.jpg" target="_blank" rel="noopener"><span aria-hidden="true">🖼️</span> Tabla política</a>
+              <a class="btn-source" href="assets/img/f2-pestel-economico.jpg" target="_blank" rel="noopener"><span aria-hidden="true">🖼️</span> Tabla económica</a>
+              <a class="btn-source" href="assets/img/f2-pestel-sociocultural.jpg" target="_blank" rel="noopener"><span aria-hidden="true">🖼️</span> Tabla sociocultural</a>
+            </div>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>Del entorno sacamos dos cosas claras: hay ayudas para empezar, pero la luz y los materiales suben. Por eso tenemos que controlar los gastos, cuidar la fabricación y cumplir la normativa desde el principio.</p>
+            </aside>
+          </article>
+        </div>
+
+        <!-- Porter -->
+        <div class="ipanel" id="f2p-porter" role="tabpanel" aria-labelledby="f2tab-porter" data-sw-panel="f2" data-key="porter">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>Las cinco fuerzas de Porter</h3>
+              <p class="idea-hint">Pulsa una fuerza.</p>
+            </header>
+            <p class="idea-intro">Con las cinco fuerzas miramos a la competencia, a los clientes y a los proveedores para ver lo difícil que es hacerse un hueco.</p>
+            <div class="porter">
+              <button type="button" class="porter-btn porter-btn--nuevos" aria-pressed="false" aria-controls="porter-detail" data-sw-btn="porter" data-key="nuevos"><b>Nuevos competidores</b><span class="lvl lvl--alta">Alta</span></button>
+              <button type="button" class="porter-btn porter-btn--prov" aria-pressed="false" aria-controls="porter-detail" data-sw-btn="porter" data-key="prov"><b>Poder de los proveedores</b><span class="lvl lvl--media">Media</span></button>
+              <button type="button" class="porter-btn porter-btn--rival is-active" aria-pressed="true" aria-controls="porter-detail" data-sw-btn="porter" data-key="rival"><b>Rivalidad en el sector</b><span class="lvl lvl--malta">Media-alta</span></button>
+              <button type="button" class="porter-btn porter-btn--cli" aria-pressed="false" aria-controls="porter-detail" data-sw-btn="porter" data-key="cli"><b>Poder de los clientes</b><span class="lvl lvl--alta">Alta</span></button>
+              <button type="button" class="porter-btn porter-btn--sust" aria-pressed="false" aria-controls="porter-detail" data-sw-btn="porter" data-key="sust"><b>Productos sustitutivos</b><span class="lvl lvl--alta">Alta</span></button>
+            </div>
+            <div class="cv-detail" id="porter-detail" aria-live="polite">
+              <div data-sw-panel="porter" data-key="rival"><h5>Rivalidad en el sector</h5><p>Hay bastantes marcas de velas, tanto tiendas de aquí como gente que vende por Instagram, y también tiendas de regalos personalizados. Nos diferenciamos con el mensaje oculto y el envase reutilizable.</p></div>
+              <div data-sw-panel="porter" data-key="nuevos"><h5>Amenaza de nuevos competidores</h5><p>Es alta: montar una pequeña marca de velas no pide mucha inversión, así que cualquiera puede sacar algo parecido.</p></div>
+              <div data-sw-panel="porter" data-key="sust"><h5>Amenaza de productos sustitutivos</h5><p>Hay muchas cosas que pueden ocupar el lugar de nuestra vela como regalo: flores, perfumes, bombones, peluches o tarjetas regalo.</p></div>
+              <div data-sw-panel="porter" data-key="prov"><h5>Poder de los proveedores</h5><p>Es medio. Hay varios proveedores de cera, aromas y envases, así que podemos comparar precios y quedarnos con el más económico. Pero la cera de soja no la vende cualquiera.</p></div>
+              <div data-sw-panel="porter" data-key="cli"><h5>Poder de los clientes</h5><p>Es alto: tienen muchos sitios donde comprar un regalo y pueden comparar precios, diseños y calidad antes de decidirse.</p></div>
+            </div>
+            <div class="source-links">
+              <a class="btn-source" href="assets/img/f2-porter-1.jpg" target="_blank" rel="noopener"><span aria-hidden="true">🖼️</span> Ver hoja 1</a>
+              <a class="btn-source" href="assets/img/f2-porter-2.jpg" target="_blank" rel="noopener"><span aria-hidden="true">🖼️</span> Ver hoja 2</a>
+            </div>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>Casi todas las fuerzas salieron altas: entrar es fácil y el cliente tiene mucho donde elegir. Por eso nuestra forma de diferenciarnos tiene que ser el mensaje oculto y la personalización.</p>
+            </aside>
+          </article>
+        </div>
+
+        <!-- DAFO y estrategias -->
+        <div class="ipanel" id="f2p-dafo" role="tabpanel" aria-labelledby="f2tab-dafo" data-sw-panel="f2" data-key="dafo">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>DAFO y estrategias</h3>
+              <p class="idea-hint">Elige una estrategia y mira qué cruza.</p>
+            </header>
+            <div class="dafo" id="dafo">
+              <div class="dafo-q dafo-q--d">
+                <h4><b>D</b>Debilidades</h4>
+                <ul><li>Marca nueva y poco conocida</li><li>Poco dinero</li><li>Hacerlas a mano lleva tiempo</li><li>Poca experiencia en el sector</li><li>Producción limitada</li></ul>
+              </div>
+              <div class="dafo-q dafo-q--a">
+                <h4><b>A</b>Amenazas</h4>
+                <ul><li>Mucha competencia</li><li>Sustitutivos: flores, perfumes, bombones, incienso</li><li>Nuevas cuentas de Instagram que venden velas</li><li>Suben las materias primas y la luz</li><li>Se vende más en unas épocas que en otras</li></ul>
+              </div>
+              <div class="dafo-q dafo-q--f">
+                <h4><b>F</b>Fortalezas</h4>
+                <ul><li>Producto original con mensaje oculto</li><li>Velas personalizadas</li><li>Cera vegetal de soja</li><li>Envases reutilizables y embalaje reciclado</li><li>Sabemos crear contenido y expectación</li></ul>
+              </div>
+              <div class="dafo-q dafo-q--o">
+                <h4><b>O</b>Oportunidades</h4>
+                <ul><li>Crece la venta online</li><li>Interés por lo artesanal y sostenible</li><li>El tirón de TikTok e Instagram</li><li>Ayudas y subvenciones para emprender</li><li>Se buscan regalos originales y personalizados</li></ul>
+              </div>
+            </div>
+            <div class="seg estr-btns" role="group" aria-label="Estrategias">
+              <button type="button" class="seg-btn" aria-pressed="false" data-sw-btn="estr" data-key="superv">Supervivencia · D+A</button>
+              <button type="button" class="seg-btn" aria-pressed="false" data-sw-btn="estr" data-key="adapt">Adaptativas · D+O</button>
+              <button type="button" class="seg-btn" aria-pressed="false" data-sw-btn="estr" data-key="defen">Defensivas · F+A</button>
+              <button type="button" class="seg-btn" aria-pressed="false" data-sw-btn="estr" data-key="ofen">Ofensivas · F+O</button>
+            </div>
+            <div class="cv-detail" aria-live="polite">
+              <div data-sw-panel="estr" data-key="intro"><p class="cv-detail-empty">Cada estrategia junta dos cuadros del DAFO. Elige una arriba.</p></div>
+              <div data-sw-panel="estr" data-key="superv"><h5>Supervivencia: debilidades + amenazas</h5><ul><li>Controlar los costes y el stock.</li><li>Fabricar por tandas.</li><li>Tener varios proveedores para comparar precios.</li><li>Cumplir la normativa.</li></ul></div>
+              <div data-sw-panel="estr" data-key="adapt"><h5>Adaptativas: debilidades + oportunidades</h5><ul><li>Aprovechar las ayudas y subvenciones para emprender.</li><li>Crecer en redes y en internet.</li><li>Colaborar con creadores de contenido.</li><li>Formarnos en fabricación y en gestión.</li></ul></div>
+              <div data-sw-panel="estr" data-key="defen"><h5>Defensivas: fortalezas + amenazas</h5><ul><li>Diferenciar el producto.</li><li>Cuidar la calidad de los materiales y los acabados.</li><li>Precios competitivos.</li><li>Registrar la marca Vibra.</li></ul></div>
+              <div data-sw-panel="estr" data-key="ofen"><h5>Ofensivas: fortalezas + oportunidades</h5><ul><li>Campañas en redes sociales.</li><li>Promociones y descuentos.</li><li>Nuevas colecciones.</li><li>Colaboraciones con otras marcas.</li><li>Un programa de fidelización.</li></ul></div>
+            </div>
+            <div class="source-links">
+              <a class="btn-source" href="assets/img/f2-dafo.jpg" target="_blank" rel="noopener"><span aria-hidden="true">🖼️</span> Ver DAFO original</a>
+              <a class="btn-source" href="assets/img/f2-estrategias.jpg" target="_blank" rel="noopener"><span aria-hidden="true">🖼️</span> Ver estrategias</a>
+            </div>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>Con las cuatro estrategias buscamos reducir nuestras debilidades, aprovechar las oportunidades y que el negocio crezca diferenciándose de la competencia. La de fidelización la acabamos probando en la fase 3 con una tarjeta de puntos.</p>
+            </aside>
+          </article>
+        </div>
+
+        <!-- Mercado y nicho -->
+        <div class="ipanel" id="f2p-mercado" role="tabpanel" aria-labelledby="f2tab-mercado" data-sw-panel="f2" data-key="mercado">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>Mercado y nicho</h3>
+              <p class="idea-hint">22 respuestas a nuestra encuesta.</p>
+            </header>
+            <div class="market">
+              <div>
+                <p class="tools-title">Lo que nos dijo la encuesta</p>
+                <ul class="bars">
+                  <li style="--v: 100"><span>Le parece original</span><i></i><b>100 %</b></li>
+                  <li style="--v: 86.4"><span>Compraría la vela</span><i></i><b>86,4 %</b></li>
+                  <li style="--v: 81.8"><span>Ya ha comprado velas</span><i></i><b>81,8 %</b></li>
+                  <li style="--v: 77.3"><span>Tiene entre 18 y 35 años</span><i></i><b>77,3 %</b></li>
+                  <li style="--v: 77.3"><span>Quiere elegir el aroma</span><i></i><b>77,3 %</b></li>
+                  <li style="--v: 63.6"><span>Quiere elegir el mensaje</span><i></i><b>63,6 %</b></li>
+                  <li style="--v: 50"><span>Pagaría entre 10 y 15 €</span><i></i><b>50 %</b></li>
+                  <li style="--v: 45.5"><span>Pagaría menos de 10 €</span><i></i><b>45,5 %</b></li>
+                </ul>
+              </div>
+              <div>
+                <p class="tools-title">Nuestro nicho</p>
+                <div class="niche">
+                  <p><strong>Cliente principal.</strong> Jóvenes de 18 a 35 años, estudiantes y trabajadores, que usan velas para estudiar, leer o relajarse y buscan regalos originales y personalizados por menos de 15 €.</p>
+                  <p><strong>Cliente secundario.</strong> Personas de 36 a 60 años que buscan regalos artesanales y originales.</p>
+                  <p><strong>Dónde.</strong> Sobre todo en Málaga, y online al resto de España.</p>
+                </div>
+                <p class="tools-title">Tamaño del mercado</p>
+                <ul class="tam">
+                  <li><b>360.000 €</b><span><strong>TAM.</strong> Todo el mercado al que podría ir un producto como el nuestro.</span></li>
+                  <li><b>180.000 €</b><span><strong>SAM.</strong> La parte a la que de verdad podemos llegar.</span></li>
+                  <li><b>2.700 €/año</b><span><strong>SOM.</strong> Lo que esperamos conseguir al principio: unas 225 velas a 12 € de media.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="source-links">
+              <a class="btn-source" href="https://docs.google.com/forms/d/e/1FAIpQLSe9veeOJTQ2VBEFLLcR0lMyNaeqtGn2VCtYTSTudaLrSZwZWA/viewform" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Ver la encuesta</a>
+            </div>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>Los resultados nos confirman que la idea puede tener buena aceptación. Pero también vimos que el precio que teníamos pensado al principio era demasiado alto para parte del público. Las cifras del mercado son estimaciones: nos sirven para hacernos una idea y marcarnos un primer objetivo.</p>
+            </aside>
+          </article>
+        </div>
+
+        <!-- Lienzo v1 -->
+        <div class="ipanel" id="f2p-lienzo" role="tabpanel" aria-labelledby="f2tab-lienzo" data-sw-panel="f2" data-key="lienzo">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>Lienzo, versión 1</h3>
+              <p class="idea-hint">Pulsa un bloque para ver qué cambió.</p>
+            </header>
+            <p class="idea-intro">Al principio la vela era sobre todo un regalo y bastante cara. Con la encuesta y las entrevistas la cambiamos así:</p>
+            <div class="canvas-grid">
+              <div class="cv cv--socios"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv2-detail" data-sw-btn="canvas2" data-key="socios">Socios clave</button></h4>
+                <ul><li>Proveedores de envases, cera, fragancias, moldes, color, mechas y envoltorio</li><li>Clientes con seguidores que nos den a conocer</li></ul></div>
+              <div class="cv cv--actividades"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv2-detail" data-sw-btn="canvas2" data-key="actividades">Actividades clave</button></h4>
+                <ul><li>Fabricar dos tipos de vela: una sencilla y otra que marque la diferencia (toppings, mensaje oculto y olores)</li></ul></div>
+              <div class="cv cv--recursos"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv2-detail" data-sw-btn="canvas2" data-key="recursos">Recursos clave</button></h4>
+                <ul><li>Herramientas (unos 40 €)</li><li>Materiales para personalizar</li><li>Envases reutilizables</li></ul></div>
+              <div class="cv cv--propuesta"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv2-detail" data-sw-btn="canvas2" data-key="propuesta">Propuesta de valor</button></h4>
+                <ul><li>Personalización: aroma, mensaje oculto, envase y decoración</li><li>Doble uso: para casa y para regalar</li><li>Precio y formato asequibles, con tapa para el polvo</li></ul></div>
+              <div class="cv cv--relacion"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv2-detail" data-sw-btn="canvas2" data-key="relacion">Relación con clientes</button></h4>
+                <ul><li>Trato cercano en redes</li><li>Fotos de las velas en casa</li><li>Descuentos para ganar confianza</li></ul></div>
+              <div class="cv cv--canales"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv2-detail" data-sw-btn="canvas2" data-key="canales">Canales</button></h4>
+                <ul><li>Redes sociales: proceso, aromas y reacciones</li><li>Entorno cercano</li><li>Un primer lote de prueba</li></ul></div>
+              <div class="cv cv--clientes"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv2-detail" data-sw-btn="canvas2" data-key="clientes">Segmentos de clientes</button></h4>
+                <ul><li>De 18 a 35 años (77,3 %)</li><li>Ya compran velas (81,8 %)</li><li>Gastan menos de 15 €</li></ul></div>
+              <div class="cv cv--costes"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv2-detail" data-sw-btn="canvas2" data-key="costes">Estructura de costes</button></h4>
+                <ul><li><b>Fijos:</b> 40 € en jarra, medidor, termómetro, moldes, báscula y soportes</li><li><b>Variables por vela:</b> 3,25 € la sencilla y 5,90 € la personalizada</li></ul></div>
+              <div class="cv cv--ingresos"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv2-detail" data-sw-btn="canvas2" data-key="ingresos">Fuentes de ingresos</button></h4>
+                <ul class="cv-prices"><li><span>Vela sencilla</span><b>9,50 €</b></li><li><span>Vela personalizada</span><b>13,95 €</b></li></ul></div>
+            </div>
+            <div class="cv-detail" id="cv2-detail" aria-live="polite">
+              <div data-sw-panel="canvas2" data-key="intro"><p class="cv-detail-empty">Elige un bloque del lienzo.</p></div>
+              <div data-sw-panel="canvas2" data-key="socios"><h5>Socios clave</h5><p>Buscamos más proveedores para comparar precios y posibles colaboradores para probar el producto.</p></div>
+              <div data-sw-panel="canvas2" data-key="actividades"><h5>Actividades clave</h5><p>Pasamos de una sola línea de producto a dos: una vela sencilla y otra personalizada.</p></div>
+              <div data-sw-panel="canvas2" data-key="recursos"><h5>Recursos clave</h5><p>Añadimos los materiales para personalizar las velas y los envases reutilizables.</p></div>
+              <div data-sw-panel="canvas2" data-key="propuesta"><h5>Propuesta de valor</h5><p>Le dimos más peso a la personalización y a que la vela sirva tanto para casa como para regalar. En la encuesta, el 77,3 % quería elegir el aroma y el 63,6 % el mensaje.</p></div>
+              <div data-sw-panel="canvas2" data-key="relacion"><h5>Relación con clientes</h5><p>Un trato más cercano: ayudar a cada cliente a elegir el aroma y la personalización.</p></div>
+              <div data-sw-panel="canvas2" data-key="canales"><h5>Canales</h5><p>Apostamos más por las redes sociales y por probar el producto con un primer lote.</p></div>
+              <div data-sw-panel="canvas2" data-key="clientes"><h5>Segmentos de clientes</h5><p>Ampliamos el público a toda la franja de 18 a 35 años, que ya compra velas.</p></div>
+              <div data-sw-panel="canvas2" data-key="costes"><h5>Estructura de costes</h5><p>Separamos el coste de cada tipo de vela para calcular mejor. Un lote de prueba de 20 velas (10 y 10) cuesta 91,50 € en materiales más los 40 € de herramientas: 138,50 €.</p></div>
+              <div data-sw-panel="canvas2" data-key="ingresos"><h5>Fuentes de ingresos</h5><p>Bajamos los precios y creamos dos velas: la sencilla a 9,50 € y la personalizada a 13,95 €. Ese lote de 20 velas daría 234,50 €, es decir, 96 € de beneficio.</p></div>
+            </div>
+            <div class="source-links">
+              <a class="btn-source" href="assets/img/f2-lienzo-v1.jpg" target="_blank" rel="noopener"><span aria-hidden="true">🖼️</span> Ver lienzo original</a>
+            </div>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>Este análisis nos ha servido para conocer mejor el mercado y adaptar la idea a lo que buscan los clientes. La vela gusta por lo original, pero el precio inicial era demasiado alto para parte del público. Por eso creamos dos opciones: una sencilla de 9,50 € y otra personalizada de 13,95 €.</p>
+            </aside>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. FASE 3: CLIENTE Y PROPUESTA DE VALOR ============ -->
+    <section id="fase-3" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">08</span>
+          <h2>Cliente y propuesta de valor</h2>
+          <p>Fase 3. Salimos a preguntar: cinco experimentos (la vela, una encuesta, la web, Instagram y una tarjeta de fidelización) y tres entrevistas. Con lo que aprendimos rehicimos el perfil de nuestro cliente.</p>
+          <nav class="phase-nav" aria-label="Fases del plan de empresa"><a href="#idea-negocio">Fase 1 · Idea</a><a href="#fase-2">Fase 2 · Entorno</a><a href="#fase-3" aria-current="location">Fase 3 · Cliente</a><a href="#fase-4">Fase 4 · Validación</a></nav>
+        </div>
+
+        <div class="tabs itabs reveal" role="tablist" aria-label="Partes de la fase 3">
+          <button type="button" class="itab is-active" role="tab" id="f3tab-perfil" aria-controls="f3p-perfil" data-sw-btn="f3" data-key="perfil">Perfil del cliente</button>
+          <button type="button" class="itab" role="tab" id="f3tab-exp" aria-controls="f3p-exp" data-sw-btn="f3" data-key="exp">Experimentos</button>
+          <button type="button" class="itab" role="tab" id="f3tab-ent" aria-controls="f3p-ent" data-sw-btn="f3" data-key="ent">Entrevistas</button>
+        </div>
+
+        <!-- Perfil del cliente: antes y después -->
+        <div class="ipanel" id="f3p-perfil" role="tabpanel" aria-labelledby="f3tab-perfil" data-sw-panel="f3" data-key="perfil">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>Lienzo del cliente: la vela</h3>
+              <div class="seg" role="group" aria-label="Qué versión ver">
+                <button type="button" class="seg-btn is-active" aria-pressed="true" data-sw-btn="vpv" data-key="v1">Antes</button>
+                <button type="button" class="seg-btn" aria-pressed="false" data-sw-btn="vpv" data-key="v2">Después de probar</button>
+              </div>
+            </header>
+            <p class="idea-intro">A la izquierda, cómo es nuestro cliente; a la derecha, lo que le ofrecemos. Hicimos uno por experimento. Este es el de la vela, el que más cambió. En la segunda versión lo nuevo va marcado.</p>
+
+            <div class="vp" data-sw-panel="vpv" data-key="v1">
+              <div class="vp-col">
+                <p class="vp-side">El cliente</p>
+                <div class="vp-box"><h4>Segmento</h4><ul><li>Personas a las que les gustan los productos artesanales y ecológicos</li><li>Personas a las que les cuesta concentrarse</li><li>Personas a las que les cuesta expresar sus sentimientos</li><li>Personas que quieren regalar algo original (personalizado)</li></ul></div>
+                <div class="vp-box"><h4>Trabajos del cliente</h4><ul><li>Ahorrar tiempo eligiendo cómo quiere su vela</li><li>Regalar algo diferente y especial</li><li>Expresar sus sentimientos con un mensaje</li><li>Sentirse motivado, tranquilo o feliz al descubrir el mensaje</li><li>Encontrar un regalo para cumpleaños, aniversarios u otra ocasión</li><li>Decorar su casa o su habitación</li></ul></div>
+                <div class="vp-box"><h4>Dolores</h4><ul><li>No saber qué regalar</li><li>Que los regalos de siempre sean poco originales</li><li>Tener dificultades para expresar lo que siente</li><li>Productos poco respetuosos con el medioambiente</li></ul></div>
+                <div class="vp-box"><h4>Alegrías</h4><ul><li>Sorprender a alguien con un regalo diferente</li><li>Encontrar un mensaje bonito dentro de la vela</li><li>Elegir el aroma, el color y el mensaje</li><li>Tener un producto hecho a su gusto</li><li>Una vela que también decora</li><li>Saber que compra algo más sostenible</li></ul></div>
+              </div>
+              <div class="vp-col">
+                <p class="vp-side">Lo que ofrecemos</p>
+                <div class="vp-box vp-box--sol"><h4>Solución</h4><p>Velas sostenibles con un mensaje sorpresa dentro que aparece cuando se va consumiendo. El cliente la personaliza eligiendo el aroma, el color, el envase y el mensaje. Sirve tanto para regalar como para disfrutarla uno mismo.</p></div>
+                <div class="vp-box"><h4>Precio</h4><ul><li>Entre 10 y 15 € por vela</li><li>Puede cambiar según el tamaño y la personalización</li><li>Las ediciones especiales podrían tener otro precio</li></ul></div>
+                <div class="vp-box"><h4>Aliviadores de dolores</h4><ul><li>Una opción diferente para quien no sabe qué regalar</li><li>Elegir el mensaje para que cada vela sea más personal</li><li>Varias opciones para que encuentre la vela que busca</li><li>Materiales sostenibles</li></ul></div>
+                <div class="vp-box"><h4>Potenciadores de alegrías</h4><ul><li>El mensaje sorpresa hace el regalo más emocionante</li><li>Se personaliza a su gusto</li><li>Diferentes aromas, colores y envases</li><li>Mensajes de amor, amistad, cumpleaños o motivación</li><li>Puede convertirse en un recuerdo especial</li><li>Queda bonita como decoración</li></ul></div>
+              </div>
+            </div>
+
+            <div class="vp" data-sw-panel="vpv" data-key="v2">
+              <div class="vp-col">
+                <p class="vp-side">El cliente</p>
+                <div class="vp-box"><h4>Segmento</h4><ul><li>Personas que buscan regalos originales y personalizados para ocasiones especiales</li><li class="is-new">Personas que quieren comprar velas para ellas mismas</li><li>Personas interesadas en productos artesanales y sostenibles</li><li>Personas a las que les cuesta expresar sus sentimientos</li></ul></div>
+                <div class="vp-box"><h4>Trabajos del cliente</h4><ul><li>Encontrar regalos originales para cumpleaños, aniversarios y otras ocasiones</li><li>Comprar velas para decorar su casa o su habitación</li><li class="is-new">Disfrutar de un momento de tranquilidad y crear buen ambiente</li><li>Expresar sus sentimientos con un mensaje especial</li><li class="is-new">Comprar algo personalizado para disfrutarlo uno mismo</li></ul></div>
+                <div class="vp-box"><h4>Dolores</h4><ul><li>No encontrar regalos originales</li><li>Que los regalos de siempre sean poco personales</li><li>Tener dificultades para expresar sus sentimientos</li><li class="is-new">No encontrar velas que se adapten a sus gustos</li><li>Productos poco respetuosos con el medioambiente</li><li class="is-new">Tener poco presupuesto para un regalo</li></ul></div>
+                <div class="vp-box"><h4>Alegrías</h4><ul><li>Sorprender a alguien con un regalo original</li><li>Descubrir un mensaje oculto dentro de la vela</li><li>Elegir el aroma y el mensaje</li><li>Tener una vela hecha a su gusto</li><li class="is-new">Comprarse una vela para disfrutarla uno mismo</li><li>Usarla como decoración en casa</li><li>Comprar algo más sostenible</li></ul></div>
+              </div>
+              <div class="vp-col">
+                <p class="vp-side">Lo que ofrecemos</p>
+                <div class="vp-box vp-box--sol"><h4>Solución</h4><p>Velas artesanales y sostenibles con un mensaje oculto que aparece cuando se va consumiendo. Se personalizan eligiendo sobre todo el aroma y el mensaje, y también el color y el envase. <mark>Hemos descubierto que no solo se comprarían para regalar, sino también para uno mismo y para decorar, así que queremos ofrecer opciones para cada gusto y cada presupuesto.</mark></p></div>
+                <div class="vp-box"><h4>Precio</h4><ul><li>Sobre todo entre 10 y 15 € por vela</li><li class="is-new">Hay gente que prefiere pagar menos de 10 €</li><li>Puede variar según la personalización</li><li class="is-new">Valorar otros tamaños para otros precios</li></ul></div>
+                <div class="vp-box"><h4>Aliviadores de dolores</h4><ul><li>Una alternativa a los regalos de siempre</li><li>Elegir el mensaje para que cada vela sea más personal</li><li>Opciones de personalización para cada gusto</li><li>Materiales sostenibles y <span class="is-new-inline">envases reutilizables</span></li><li class="is-new">Tamaños distintos para que haya opciones más económicas</li></ul></div>
+                <div class="vp-box"><h4>Potenciadores de alegrías</h4><ul><li>El mensaje oculto hace el regalo diferente y emocionante</li><li>La personalización crea una vela única</li><li>Diferentes aromas, colores y envases</li><li>Mensajes de amor, amistad, cumpleaños o motivación</li><li>También sirve para decorar y crear ambiente</li><li class="is-new">Se puede comprar para regalar o para uno mismo</li><li class="is-new">Diferentes tamaños</li></ul></div>
+              </div>
+            </div>
+
+            <div class="source-links">
+              <a class="btn-source" href="assets/docs/f3-segmentos-1.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> Primera ficha (los 5 lienzos)</a>
+              <a class="btn-source" href="assets/docs/f3-segmentos-2.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> Segunda ficha</a>
+            </div>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>Pensábamos que Vibra era sobre todo un regalo para gente de 18 a 25 años a la que le cuesta expresar lo que siente. Las pruebas nos dijeron que mucha gente la quiere para sí misma y para decorar, y que no todos pueden gastar lo mismo. Por eso le damos más peso al uso personal y a la personalización, y adaptamos los precios para llegar a más gente.</p>
+            </aside>
+          </article>
+        </div>
+
+        <!-- Experimentos -->
+        <div class="ipanel" id="f3p-exp" role="tabpanel" aria-labelledby="f3tab-exp" data-sw-panel="f3" data-key="exp">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>Cinco experimentos</h3>
+              <p class="idea-hint">Elige uno: qué pensábamos y qué pasó.</p>
+            </header>
+            <div class="motivo-layout">
+              <div class="motivo-btns" role="tablist" aria-label="Experimentos">
+                <button type="button" class="motivo-btn is-active" role="tab" id="exp-vela" aria-controls="expp-vela" data-sw-btn="exp" data-key="vela"><b>La vela</b><span>Enseñar la idea</span></button>
+                <button type="button" class="motivo-btn" role="tab" id="exp-encuesta" aria-controls="expp-encuesta" data-sw-btn="exp" data-key="encuesta"><b>Encuesta</b><span>22 respuestas</span></button>
+                <button type="button" class="motivo-btn" role="tab" id="exp-web" aria-controls="expp-web" data-sw-btn="exp" data-key="web"><b>Página web</b><span>10 personas la prueban</span></button>
+                <button type="button" class="motivo-btn" role="tab" id="exp-insta" aria-controls="expp-insta" data-sw-btn="exp" data-key="insta"><b>Instagram</b><span>Dar a conocer Vibra</span></button>
+                <button type="button" class="motivo-btn" role="tab" id="exp-tarjeta" aria-controls="expp-tarjeta" data-sw-btn="exp" data-key="tarjeta"><b>Tarjeta de fidelización</b><span>5 puntos = 20 %</span></button>
+              </div>
+              <div class="motivo-panels">
+                <div class="exp-panel" id="expp-vela" role="tabpanel" aria-labelledby="exp-vela" data-sw-panel="exp" data-key="vela">
+                  <span class="verdict verdict--mid">A medias</span>
+                  <dl class="exp-dl">
+                    <dt>Lo que pensábamos</dt><dd>Que les interesaría sobre todo a quienes les cuesta expresar lo que sienten y a quienes estudian, de 18 a 25 años, y que pagarían de 10 a 15 € por vela.</dd>
+                    <dt>Teníamos razón si…</dt><dd>A más del 70 % le gusta la idea, al menos la mitad la compraría y la mayoría acepta de 10 a 15 €.</dd>
+                    <dt>Lo que pasó</dt><dd>Al 100 % le gusta y el 86,4 % la compraría. El precio se queda justo: la mitad pagaría de 10 a 15 €, pero muchos prefieren menos de 10 €. Y muchos la quieren para ellos y para decorar, no solo para regalar.</dd>
+                    <dt>Qué cambiamos</dt><dd>Presentarla también para uso personal y decoración, pensar en un tamaño más pequeño y barato y dar prioridad al aroma y al mensaje.</dd>
+                  </dl>
+                  <div class="source-links source-links--left">
+                    <a class="btn-source" href="assets/docs/f3-experimento-vela.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> Ficha del experimento</a>
+                    <a class="btn-source" href="assets/docs/f3-aprendizaje-vela.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> Ficha de aprendizaje</a>
+                  </div>
+                </div>
+                <div class="exp-panel" id="expp-encuesta" role="tabpanel" aria-labelledby="exp-encuesta" data-sw-panel="exp" data-key="encuesta">
+                  <span class="verdict verdict--mid">A medias</span>
+                  <dl class="exp-dl">
+                    <dt>Lo que pensábamos</dt><dd>Que la querrían los de 18 a 25 años, sobre todo para regalar, y que pagarían de 10 a 15 €.</dd>
+                    <dt>Teníamos razón si…</dt><dd>Llegamos a 20 respuestas, al 70 % le gusta la idea y al menos la mitad la compraría.</dd>
+                    <dt>Lo que pasó</dt><dd>22 respuestas. Acertamos a medias: los de 18 a 25 son el grupo principal (45,5 %), pero los de 26 a 35 también compran mucho (31,8 %). Lo que más salió fue comprársela a uno mismo (63,6 %), por delante del cumpleaños (50 %). En el precio hubo empate: 50 % de 10 a 15 € y 45,5 % menos de 10 €.</dd>
+                    <dt>Qué cambiamos</dt><dd>Venderla también como autorregalo y como decoración, tener 3 o 4 aromas distintos y pensar en un tamaño más económico.</dd>
+                  </dl>
+                  <div class="source-links source-links--left">
+                    <a class="btn-source" href="https://docs.google.com/forms/d/e/1FAIpQLSe9veeOJTQ2VBEFLLcR0lMyNaeqtGn2VCtYTSTudaLrSZwZWA/viewform" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Ver la encuesta</a>
+                    <a class="btn-source" href="assets/docs/f3-experimento-encuesta.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> Ficha del experimento</a>
+                    <a class="btn-source" href="assets/docs/f3-aprendizaje-encuesta.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> Ficha de aprendizaje</a>
+                  </div>
+                </div>
+                <div class="exp-panel" id="expp-web" role="tabpanel" aria-labelledby="exp-web" data-sw-panel="exp" data-key="web">
+                  <span class="verdict verdict--mid">A medias</span>
+                  <dl class="exp-dl">
+                    <dt>Lo que pensábamos</dt><dd>Que la gente encontraría sin problema las velas y la opción de personalizarlas.</dd>
+                    <dt>Teníamos razón si…</dt><dd>El 80 % llega a personalizar una vela y al carrito sin ayuda, y más de la mitad muestra interés en comprar.</dd>
+                    <dt>Lo que pasó</dt><dd>Probaron la web 10 personas. 9 querían comprar una vela, pero solo 4 llegaron solas a personalizarla y 2 necesitaron que les orientáramos. El interés se cumple; la facilidad de uso, no.</dd>
+                    <dt>Qué cambiamos</dt><dd>Ordenar mejor el menú, hacer más visible «Crea tu vela», poner más imágenes y explicar mejor el mensaje oculto y los precios.</dd>
+                  </dl>
+                  <div class="source-links source-links--left">
+                    <a class="btn-source" href="https://vibra-velas.netlify.app/" target="_blank" rel="noopener"><span aria-hidden="true">↗</span> Abrir la web</a>
+                    <a class="btn-source" href="assets/docs/f3-experimento-web.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> Ficha del experimento</a>
+                    <a class="btn-source" href="assets/docs/f3-aprendizaje-web.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> Ficha de aprendizaje</a>
+                  </div>
+                </div>
+                <div class="exp-panel" id="expp-insta" role="tabpanel" aria-labelledby="exp-insta" data-sw-panel="exp" data-key="insta">
+                  <span class="verdict verdict--ok">Se cumple</span>
+                  <dl class="exp-dl">
+                    <dt>Lo que pensábamos</dt><dd>Que el mensaje escondido daría curiosidad y que, publicando a diario, conseguiríamos seguidores interesados.</dd>
+                    <dt>Teníamos razón si…</dt><dd>La cuenta llega a 50 seguidores y la gente visita el perfil y pregunta por las velas.</dd>
+                    <dt>Lo que pasó</dt><dd>612 visualizaciones, 570 de ellas en reels. El primer reel tuvo 29 y el último 254. Visitaron el perfil 70 personas, pero solo 7 pincharon en el enlace de la web. En la fase 4 ya teníamos 66 seguidores.</dd>
+                    <dt>Qué cambiamos</dt><dd>Más reels, vídeos que expliquen cómo sale el mensaje y frases que inviten a entrar en la web.</dd>
+                  </dl>
+                  <div class="source-links source-links--left">
+                    <a class="btn-source" href="https://www.instagram.com/vibra.candles.shop" target="_blank" rel="noopener"><span aria-hidden="true">↗</span> Ver Instagram</a>
+                    <a class="btn-source" href="assets/docs/f3-experimento-instagram.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> Ficha del experimento</a>
+                    <a class="btn-source" href="assets/docs/f3-aprendizaje-instagram.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> Ficha de aprendizaje</a>
+                  </div>
+                </div>
+                <div class="exp-panel" id="expp-tarjeta" role="tabpanel" aria-labelledby="exp-tarjeta" data-sw-panel="exp" data-key="tarjeta">
+                  <span class="verdict verdict--ok">Se cumple</span>
+                  <dl class="exp-dl">
+                    <dt>Lo que pensábamos</dt><dd>Que una tarjeta de puntos (un punto por vela y un 20 % de descuento al llegar a 5) haría que la gente volviera a comprar.</dd>
+                    <dt>Teníamos razón si…</dt><dd>Al menos el 70 % muestra interés y a la mayoría le animaría a repetir.</dd>
+                    <dt>Lo que pasó</dt><dd>Se la enseñamos a 10 personas: a 8 les pareció interesante sumar puntos, 7 querían el 20 % de descuento y 6 dijeron que les animaría a volver. Pero no basta con la tarjeta: la vela también tiene que gustar.</dd>
+                    <dt>Qué cambiamos</dt><dd>Mantenerla gratis y con el mismo sistema, explicar mejor cómo se suman y se canjean los puntos y darla después de cada compra.</dd>
+                  </dl>
+                  <div class="source-links source-links--left">
+                    <a class="btn-source" href="assets/docs/f3-experimento-tarjeta.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> Ficha del experimento</a>
+                    <a class="btn-source" href="assets/docs/f3-aprendizaje-tarjeta.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📄</span> Ficha de aprendizaje</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>La idea de Vibra gusta, y en algunos casos más de lo que esperábamos. Pero cada experimento nos dio algo que mejorar: el precio, la navegación de la web o conseguir que quien nos ve en Instagram acabe entrando en la tienda.</p>
+            </aside>
+          </article>
+        </div>
+
+        <!-- Entrevistas -->
+        <div class="ipanel" id="f3p-ent" role="tabpanel" aria-labelledby="f3tab-ent" data-sw-panel="f3" data-key="ent">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>Tres entrevistas</h3>
+              <p class="idea-hint">Sin nombres: cada persona lleva un código.</p>
+            </header>
+            <p class="idea-intro">Maite hizo las tres entrevistas a finales de noviembre con una ficha de 16 preguntas. Cada una se centró en una parte: el prototipo, Instagram y el precio. Las fichas originales las guardamos nosotros.</p>
+            <div class="interviews">
+              <div class="iv">
+                <p class="iv-code">E1</p>
+                <p class="iv-who">27 años · opositora · <em>el prototipo</em></p>
+                <ul>
+                  <li>Le encanta la idea y compraría una para la mesita de noche y para estudiar.</li>
+                  <li>Mejor el mensaje en el fondo, para que no se mueva mientras se derrite.</li>
+                  <li>El mensaje lo ve para regalar; para ella la cogería sin mensaje.</li>
+                  <li>Pagaría de 12 a 15 €: siendo artesanal y personalizada, hasta le parece barata.</li>
+                  <li>Nos pidió una tarjetita que diga cuánto tarda en salir el mensaje.</li>
+                </ul>
+                <p class="iv-did"><strong>Lo que hizo:</strong> nos dejó su correo y empezó a seguir la cuenta.</p>
+              </div>
+              <div class="iv">
+                <p class="iv-code">E2</p>
+                <p class="iv-who">46 años · trabaja en una panadería · <em>Instagram</em></p>
+                <ul>
+                  <li>Para leer se pone un té y una vela para el ambiente.</li>
+                  <li>La cuenta le transmite tranquilidad y cercanía.</li>
+                  <li>Ver el proceso le da confianza: «una vela artesanal gana más puntos».</li>
+                  <li>Quiere ver a clientes con la vela encendida, no solo fotos.</li>
+                  <li>Hay que explicar bien cómo comprar por internet, sobre todo para la gente mayor.</li>
+                </ul>
+                <p class="iv-did"><strong>Lo que hizo:</strong> empezó a seguirnos en Instagram.</p>
+              </div>
+              <div class="iv">
+                <p class="iv-code">E3</p>
+                <p class="iv-who">56 años · dependienta · <em>el precio</em></p>
+                <ul>
+                  <li>Por una vela de 250 g, de 10 a 15 € le parece muy barato, «pero para empezar está bien».</li>
+                  <li>Una grande por unos 30 € le parece bien; ya ha pagado eso.</li>
+                  <li>Pagaría más por elegir estilo, mensaje, color y aroma.</li>
+                  <li>El envoltorio debería ir incluido; el mensaje, como extra.</li>
+                  <li>«Que no dejemos de innovar».</li>
+                </ul>
+                <p class="iv-did"><strong>Lo que hizo:</strong> no apuntamos que nos siguiera ni que dejara un contacto.</p>
+              </div>
+            </div>
+            <p class="tools-title">¿Cuánto gastan en un regalo para alguien cercano?</p>
+            <ul class="step-tags">
+              <li>E1: 25 – 40 €</li><li>E2: 40 – 50 € (familia)</li><li>E3: 35 – 50 €</li>
+            </ul>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>Las tres entrevistas coincidieron con la encuesta: la idea gusta y lo que la hace distinta es el mensaje y la personalización. También vimos que las personas de más edad prefieren velas más sencillas a la vista, mientras que las jóvenes se fijan más en la decoración. Y la persona que habló del precio nos hizo dudar: a lo mejor nos estamos quedando cortos.</p>
+            </aside>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. FASE 4: VALIDACIÓN ============ -->
+    <section id="fase-4" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">09</span>
+          <h2>Validación</h2>
+          <p>Fase 4. Con los prototipos hechos tocaba comprobar si nuestra propuesta interesa de verdad, separando lo que la gente dice de lo que hace, y decidir si seguir, ajustar o cambiar de idea.</p>
+          <nav class="phase-nav" aria-label="Fases del plan de empresa"><a href="#idea-negocio">Fase 1 · Idea</a><a href="#fase-2">Fase 2 · Entorno</a><a href="#fase-3">Fase 3 · Cliente</a><a href="#fase-4" aria-current="location">Fase 4 · Validación</a></nav>
+        </div>
+
+        <div class="tabs itabs reveal" role="tablist" aria-label="Partes de la fase 4">
+          <button type="button" class="itab is-active" role="tab" id="f4tab-hip" aria-controls="f4p-hip" data-sw-btn="f4" data-key="hip">Hipótesis</button>
+          <button type="button" class="itab" role="tab" id="f4tab-pmv" aria-controls="f4p-pmv" data-sw-btn="f4" data-key="pmv">PMV</button>
+          <button type="button" class="itab" role="tab" id="f4tab-res" aria-controls="f4p-res" data-sw-btn="f4" data-key="res">Resultados</button>
+          <button type="button" class="itab" role="tab" id="f4tab-dec" aria-controls="f4p-dec" data-sw-btn="f4" data-key="dec">Decisión</button>
+          <button type="button" class="itab" role="tab" id="f4tab-lienzo" aria-controls="f4p-lienzo" data-sw-btn="f4" data-key="lienzo">Lienzo v3</button>
+        </div>
+
+        <!-- Hipótesis -->
+        <div class="ipanel" id="f4p-hip" role="tabpanel" aria-labelledby="f4tab-hip" data-sw-panel="f4" data-key="hip">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>Lo que queríamos comprobar</h3>
+              <p class="idea-hint">Cinco hipótesis y cómo quedaron.</p>
+            </header>
+            <ol class="hyps">
+              <li><span class="verdict verdict--ok">Se cumple</span><strong>Interés.</strong> Las velas artesanales interesan, sobre todo si tienen algo distinto. <em>El 86,4 % la compraría y 9 de cada 10 que probaron la web querían una.</em></li>
+              <li><span class="verdict verdict--ok">Se cumple</span><strong>Valor.</strong> El mensaje oculto y la personalización hacen la vela original y especial. <em>Al 100 % le parece original.</em></li>
+              <li><span class="verdict verdict--mid">A medias</span><strong>Comprensión.</strong> La gente entiende que el mensaje aparece al consumirse la vela. <em>Hubo que explicarlo mejor y nos pidieron poner cuánto tarda en salir.</em></li>
+              <li><span class="verdict verdict--todo">Por comprobar</span><strong>Compra.</strong> La comprarían para ellos o para regalar. <em>Lo dicen, pero la web todavía no vende: falta ver una compra de verdad.</em></li>
+              <li><span class="verdict verdict--mid">A medias</span><strong>Canal.</strong> Instagram y la web sirven para llegar a los clientes. <em>Mucha gente nos ve, pero de 70 visitas al perfil solo 7 pasaron a la web.</em></li>
+            </ol>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>Lo que mejor salió fue lo que más nos importaba: que la idea guste y se vea distinta. Lo que menos, todo lo que tiene que ver con llevar al cliente de mirar a comprar.</p>
+            </aside>
+          </article>
+        </div>
+
+        <!-- PMV -->
+        <div class="ipanel" id="f4p-pmv" role="tabpanel" aria-labelledby="f4tab-pmv" data-sw-panel="f4" data-key="pmv">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>Nuestros productos mínimos viables</h3>
+              <p class="idea-hint">Lo justo para probar sin fabricar mucho.</p>
+            </header>
+            <div class="pmv">
+              <figure class="pmv-card pmv-card--wide">
+                <div class="pmv-pics">
+                  <a href="assets/img/f4-prototipo-1.jpg" target="_blank" rel="noopener"><img src="assets/img/f4-prototipo-1.jpg" alt="Dos velas abiertas de prueba: una con un muñeco de jengibre y otra con las letras TE AMO" width="1400" height="1050" loading="lazy"></a>
+                  <a href="assets/img/f4-prototipo-2.jpg" target="_blank" rel="noopener"><img src="assets/img/f4-prototipo-2.jpg" alt="Dos vasos de vela con la etiqueta de Vibra" width="1400" height="1050" loading="lazy"></a>
+                </div>
+                <figcaption><strong>Prototipo físico.</strong> Una primera vela con su recipiente, la decoración, la etiqueta y el mensaje escondido. No es todavía la vela definitiva: sirve para enseñarla y explicar cómo funciona.</figcaption>
+              </figure>
+              <figure class="pmv-card">
+                <a href="https://vibra-velas.netlify.app/" target="_blank" rel="noopener"><img src="assets/img/f4-web.jpg" alt="Portada de la web de Vibra en temporada de Navidad" width="1400" height="668" loading="lazy"></a>
+                <figcaption><strong>Página web.</strong> Para ver si se entiende la idea y si se encuentra la opción de personalizar.</figcaption>
+              </figure>
+              <figure class="pmv-card">
+                <a href="https://www.instagram.com/vibra.candles.shop" target="_blank" rel="noopener"><img src="assets/img/f4-instagram.jpg" alt="Perfil de Instagram de Vibra con 5 publicaciones y 66 seguidores" width="318" height="250" loading="lazy"></a>
+                <figcaption><strong>Instagram.</strong> Para dar a conocer la marca y hablar con los clientes.</figcaption>
+              </figure>
+              <figure class="pmv-card">
+                <img src="assets/img/f4-tarjeta.jpg" alt="Diseño de la tarjeta de fidelización de Vibra" width="306" height="216" loading="lazy">
+                <figcaption><strong>Tarjeta de fidelización.</strong> Un punto por compra y un 20 % de descuento al llegar a cinco.</figcaption>
+              </figure>
+              <div class="pmv-card pmv-card--text">
+                <p><strong>Encuesta y entrevistas.</strong> 22 respuestas en Google Forms y tres entrevistas a personas de 27, 46 y 56 años, con distintas edades y situaciones.</p>
+                <a class="btn-source" href="https://docs.google.com/forms/d/e/1FAIpQLSe9veeOJTQ2VBEFLLcR0lMyNaeqtGn2VCtYTSTudaLrSZwZWA/viewform" target="_blank" rel="noopener"><span aria-hidden="true">📝</span> Ver la encuesta</a>
+              </div>
+            </div>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>Nos centramos solo en lo necesario para comprobar si la idea podía funcionar. Así tuvimos varias formas de enseñar Vibra y de ver cómo reaccionaba la gente sin gastar en fabricar.</p>
+            </aside>
+          </article>
+        </div>
+
+        <!-- Resultados: dicen vs hacen -->
+        <div class="ipanel" id="f4p-res" role="tabpanel" aria-labelledby="f4tab-res" data-sw-panel="f4" data-key="res">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>Lo que dicen y lo que hacen</h3>
+              <div class="seg" role="group" aria-label="Qué resultados ver">
+                <button type="button" class="seg-btn is-active" aria-pressed="true" data-sw-btn="dice" data-key="dicen">Lo que dicen</button>
+                <button type="button" class="seg-btn" aria-pressed="false" data-sw-btn="dice" data-key="hacen">Lo que hacen</button>
+              </div>
+            </header>
+            <div data-sw-panel="dice" data-key="dicen">
+              <p class="idea-intro">Interés de palabra: lo que nos contestaron en la encuesta, en la web y en las entrevistas.</p>
+              <ul class="bars">
+                <li style="--v: 100"><span>Le parece original</span><i></i><b>100 %</b></li>
+                <li style="--v: 90"><span>Quiere comprar tras ver la web</span><i></i><b>9 / 10</b></li>
+                <li style="--v: 86.4"><span>Compraría una vela Vibra</span><i></i><b>86,4 %</b></li>
+                <li style="--v: 70"><span>Quiere el 20 % de la tarjeta</span><i></i><b>7 / 10</b></li>
+                <li style="--v: 95.5"><span>Pagaría menos de 15 €</span><i></i><b>95,5 %</b></li>
+              </ul>
+            </div>
+            <div data-sw-panel="dice" data-key="hacen">
+              <p class="idea-intro">Comportamiento real: lo que vimos que hacía la gente.</p>
+              <div class="funnels">
+                <div class="funnel">
+                  <p class="tools-title">Instagram</p>
+                  <ol><li style="--v: 100"><b>612</b> visualizaciones</li><li style="--v: 11.4"><b>70</b> visitas al perfil</li><li style="--v: 1.1"><b>7</b> clics a la web</li></ol>
+                </div>
+                <div class="funnel">
+                  <p class="tools-title">Página web</p>
+                  <ol><li style="--v: 100"><b>10</b> personas la prueban</li><li style="--v: 40"><b>4</b> llegan solas a personalizar</li></ol>
+                  <p class="funnel-note">Otras 2 necesitaron que les orientáramos.</p>
+                </div>
+              </div>
+              <ul class="step-tags">
+                <li>81,8 % ya ha comprado velas</li><li>66 seguidores</li><li>Reels: de 29 a 254 visualizaciones</li><li>2 entrevistadas empezaron a seguirnos y 1 nos dejó su correo</li>
+              </ul>
+            </div>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>De palabra, casi todo el mundo compraría. Pero cuando hay que dar un paso más, como pasar de Instagram a la web o encontrar la personalización, se queda mucha gente por el camino. Eso es lo que más tenemos que mejorar.</p>
+            </aside>
+          </article>
+        </div>
+
+        <!-- Decisión -->
+        <div class="ipanel" id="f4p-dec" role="tabpanel" aria-labelledby="f4tab-dec" data-sw-panel="f4" data-key="dec">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>Nuestra decisión</h3>
+              <p class="idea-hint">¿Seguir o cambiar de idea?</p>
+            </header>
+            <div class="decision">
+              <div class="decision-opt is-chosen"><b>Perseverar</b><span>con ajustes</span></div>
+              <div class="decision-opt"><b>Pivotar</b><span>cambiar de idea</span></div>
+            </div>
+            <p class="idea-intro">La propuesta es original y despierta interés, así que no hace falta cambiar de idea, sino mejorarla con lo aprendido. Los ajustes:</p>
+            <ol class="motivo-top motivo-top--list">
+              <li><strong>Público más amplio.</strong> Damos importancia a los de 18 a 35 años, sin dejar fuera a otras edades.</li>
+              <li><strong>Dos velas.</strong> Una sencilla con mensaje oculto y otra más personalizada, con opciones de decoración.</li>
+              <li><strong>Diseños sencillos.</strong> Para quien prefiere algo menos recargado.</li>
+              <li><strong>Mejor web.</strong> Que la personalización se encuentre más fácil.</li>
+              <li><strong>Seguir en Instagram.</strong> Como uno de nuestros canales principales.</li>
+            </ol>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>No consideramos necesario cambiar nuestra idea de negocio, sino mejorarla a partir de lo que hemos aprendido durante las pruebas.</p>
+            </aside>
+          </article>
+        </div>
+
+        <!-- Lienzo v3 -->
+        <div class="ipanel" id="f4p-lienzo" role="tabpanel" aria-labelledby="f4tab-lienzo" data-sw-panel="f4" data-key="lienzo">
+          <article class="card idea-card">
+            <header class="idea-card-head">
+              <h3>Lienzo, versión 3</h3>
+              <p class="idea-hint">Los bloques con punto dorado cambian.</p>
+            </header>
+            <div class="canvas-grid">
+              <div class="cv cv--socios"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv4-detail" data-sw-btn="canvas4" data-key="socios">Socios clave</button></h4>
+                <ul><li>Proveedores de cera de soja, aromas, envases y mechas</li><li>Clientes con seguidores que nos den a conocer</li></ul></div>
+              <div class="cv cv--actividades"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv4-detail" data-sw-btn="canvas4" data-key="actividades">Actividades clave</button></h4>
+                <ul><li>Fabricar por tandas las dos velas</li><li>Publicar reels</li><li>Mejorar la web</li></ul></div>
+              <div class="cv cv--recursos"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv4-detail" data-sw-btn="canvas4" data-key="recursos">Recursos clave</button></h4>
+                <ul><li>Herramientas (unos 40 €)</li><li>Materiales para personalizar y envases reutilizables</li><li>La web y la cuenta de Instagram</li></ul></div>
+              <div class="cv cv--propuesta is-changed"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv4-detail" data-sw-btn="canvas4" data-key="propuesta">Propuesta de valor</button></h4>
+                <ul><li>Mensaje oculto que aparece al usar la vela</li><li>Personalización, sobre todo del aroma y el mensaje</li><li>Para regalar o para uno mismo</li></ul></div>
+              <div class="cv cv--relacion is-changed"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv4-detail" data-sw-btn="canvas4" data-key="relacion">Relación con clientes</button></h4>
+                <ul><li>Trato cercano por Instagram</li><li>Tarjeta de fidelización: 5 compras, 20 % de descuento</li></ul></div>
+              <div class="cv cv--canales is-changed"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv4-detail" data-sw-btn="canvas4" data-key="canales">Canales</button></h4>
+                <ul><li>Página web</li><li>Instagram, sobre todo reels</li></ul></div>
+              <div class="cv cv--clientes is-changed"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv4-detail" data-sw-btn="canvas4" data-key="clientes">Segmentos de clientes</button></h4>
+                <ul><li>De 18 a 35 años, para ellos o para regalar</li><li>Otras edades, con diseños más sencillos</li></ul></div>
+              <div class="cv cv--costes"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv4-detail" data-sw-btn="canvas4" data-key="costes">Estructura de costes</button></h4>
+                <ul><li><b>Fijos:</b> 40 € en herramientas</li><li><b>Variables por vela:</b> 3,25 € la sencilla y 5,90 € la personalizada</li></ul></div>
+              <div class="cv cv--ingresos is-changed"><h4><button type="button" class="cv-btn" aria-pressed="false" aria-controls="cv4-detail" data-sw-btn="canvas4" data-key="ingresos">Fuentes de ingresos</button></h4>
+                <ul class="cv-prices"><li><span>Sencilla con mensaje</span><b>9,50 €</b></li><li><span>Personalizada</span><b>13,95 €</b></li></ul></div>
+            </div>
+            <div class="cv-detail" id="cv4-detail" aria-live="polite">
+              <div data-sw-panel="canvas4" data-key="intro"><p class="cv-detail-empty">Elige un bloque del lienzo.</p></div>
+              <div data-sw-panel="canvas4" data-key="socios"><h5>Socios clave</h5><p>Se mantiene como en la versión anterior.</p></div>
+              <div data-sw-panel="canvas4" data-key="actividades"><h5>Actividades clave</h5><p>Seguimos con las dos líneas de vela. Lo que añadimos es trabajo de comunicación: más reels y arreglar la navegación de la web.</p></div>
+              <div data-sw-panel="canvas4" data-key="recursos"><h5>Recursos clave</h5><p>Se mantiene. La web y la cuenta de Instagram ya forman parte de lo que tenemos.</p></div>
+              <div data-sw-panel="canvas4" data-key="propuesta"><h5>Propuesta de valor</h5><p>Reforzamos la personalización y el mensaje oculto como lo que diferencia a Vibra.</p></div>
+              <div data-sw-panel="canvas4" data-key="relacion"><h5>Relación con clientes</h5><p>Incorporamos la tarjeta de fidelización para animar a repetir compra.</p></div>
+              <div data-sw-panel="canvas4" data-key="canales"><h5>Canales</h5><p>Mantenemos la web y las redes, sobre todo Instagram, para presentar y vender las velas.</p></div>
+              <div data-sw-panel="canvas4" data-key="clientes"><h5>Segmentos de clientes</h5><p>Ampliamos el público y damos especial importancia a las personas de 18 a 35 años, sin dejar fuera a otros posibles compradores.</p></div>
+              <div data-sw-panel="canvas4" data-key="costes"><h5>Estructura de costes</h5><p>Se mantiene como en la versión anterior.</p></div>
+              <div data-sw-panel="canvas4" data-key="ingresos"><h5>Fuentes de ingresos</h5><p>Dos líneas: una vela sencilla con mensaje oculto por 9,50 € y otra personalizada por 13,95 €.</p></div>
+            </div>
+            <aside class="reflexion">
+              <p class="reflexion-title">Nuestra conclusión</p>
+              <p>Las pruebas nos han permitido conocer mejor a nuestros posibles clientes, comprobar el interés que despierta la propuesta y ver lo que teníamos que mejorar. Con eso llegamos a una tercera versión del modelo de negocio, más adaptada a lo que pide el mercado.</p>
+            </aside>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10. REFLEXIÓN ============ -->
+    <section id="reflexion" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">10</span>
           <h2>Valoración del Proyecto</h2>
           <p>Mi nota y mi opinión sincera sobre cada parte del portfolio.</p>
         </div>
@@ -1506,6 +2176,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=9"></script>
+  <script src="js/main.js?v=10"></script>
 </body>
 </html>

@@ -236,9 +236,10 @@
     btns.forEach(function (b, i) {
       b.addEventListener('click', function () {
         show(b.dataset.key);
-        // En el lienzo, en móvil, bajar hasta la explicación
-        if (group === 'canvas' && window.innerWidth < 960) {
-          const detail = document.getElementById('cv-detail');
+        // En los lienzos y en Porter, en móvil, bajar hasta la explicación
+        const target = b.getAttribute('aria-controls');
+        if (!isTab && target && window.innerWidth < 960) {
+          const detail = document.getElementById(target);
           if (detail) detail.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }
       });
@@ -257,7 +258,18 @@
     const hasIntro = panels.some(function (p) { return p.dataset.key === 'intro'; });
     show(active ? active.dataset.key : (hasIntro ? 'intro' : btns[0].dataset.key));
   }
-  ['idea', 'sombrero', 'petalo', 'canvas', 'motivo'].forEach(initSwitch);
+  ['idea', 'sombrero', 'petalo', 'canvas', 'motivo',
+    'f2', 'pestel', 'porter', 'estr', 'canvas2',
+    'f3', 'vpv', 'exp',
+    'f4', 'dice', 'canvas4'].forEach(initSwitch);
+
+  /* ---------- Fase 2: cada estrategia enciende los dos cuadros del DAFO que cruza ---------- */
+  const dafo = document.getElementById('dafo');
+  if (dafo) {
+    document.querySelectorAll('[data-sw-btn="estr"]').forEach(function (b) {
+      b.addEventListener('click', function () { dafo.dataset.on = b.dataset.key; });
+    });
+  }
 
   /* ---------- Idea de negocio: vista previa de la web (iframe a escala) ---------- */
   const webFrame = document.getElementById('web-frame');

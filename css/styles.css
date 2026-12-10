@@ -1965,3 +1965,167 @@ p:last-child { margin-bottom: 0; }
   .letter-paper { padding: 22px 18px 18px 34px; }
   .letter-paper::before { left: 20px; }
 }
+
+/* =========================================================
+   Fases 2, 3 y 4 del plan de empresa
+   ========================================================= */
+.motivo-btns:has(.motivo-btn:nth-child(6)) .motivo-btn { padding-top: 10px; padding-bottom: 10px; }
+
+/* Porter: las cinco fuerzas alrededor de la rivalidad */
+.porter {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-areas: ". nuevos ." "prov rival cli" ". sust .";
+  gap: 10px;
+}
+.porter-btn--nuevos { grid-area: nuevos; } .porter-btn--prov { grid-area: prov; } .porter-btn--rival { grid-area: rival; }
+.porter-btn--cli { grid-area: cli; } .porter-btn--sust { grid-area: sust; }
+.porter-btn {
+  display: grid; gap: 8px; justify-items: center; align-content: center;
+  min-height: 92px; padding: 14px 12px;
+  border: 1px solid var(--line); border-radius: 12px;
+  background: var(--bg-alt); font: inherit; text-align: center; cursor: pointer;
+  transition: background .2s, border-color .2s, box-shadow .2s, opacity .2s;
+}
+.porter-btn b { color: var(--navy-900); font-size: .95rem; }
+.porter-btn--rival { background: var(--gold-100); border-color: #ecdcae; }
+.porter-btn:hover { border-color: var(--blue-500); background: #fff; }
+.porter-btn:focus-visible { outline: 2px solid var(--blue-500); outline-offset: 2px; }
+.porter-btn.is-active { background: #fff; border-color: var(--navy-800); box-shadow: var(--shadow); }
+.porter:has(.is-active) .porter-btn:not(.is-active) { opacity: .6; }
+.lvl { padding: 2px 10px; border-radius: 999px; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; }
+.lvl--alta { background: #fbe4e1; color: #a3321f; }
+.lvl--malta { background: var(--warn-bg); color: var(--warn); }
+.lvl--media { background: var(--blue-100); color: var(--navy-700); }
+
+/* DAFO: al elegir una estrategia se encienden los dos cuadros que cruza */
+.dafo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
+.dafo-q { padding: 14px 16px; border-radius: 12px; border: 1px solid var(--line); transition: opacity .25s, box-shadow .25s, border-color .25s; }
+.dafo-q h4 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: .8rem; text-transform: uppercase; letter-spacing: .8px; color: var(--navy-900); }
+.dafo-q h4 b { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--navy-800); color: #fff; font-size: .8rem; }
+.dafo-q ul { margin: 0; padding-left: 1.05em; font-size: .9rem; line-height: 1.45; }
+.dafo-q--d { background: #f1f2f4; }
+.dafo-q--a { background: #f4edf8; }
+.dafo-q--f { background: #fcefec; }
+.dafo-q--o { background: #edf6ec; }
+.dafo[data-on] .dafo-q { opacity: .35; }
+.dafo[data-on="superv"] :is(.dafo-q--d, .dafo-q--a),
+.dafo[data-on="adapt"] :is(.dafo-q--d, .dafo-q--o),
+.dafo[data-on="defen"] :is(.dafo-q--f, .dafo-q--a),
+.dafo[data-on="ofen"] :is(.dafo-q--f, .dafo-q--o) { opacity: 1; border-color: var(--navy-800); box-shadow: var(--shadow); }
+.cv-detail ul { margin: 0; padding-left: 1.1em; }
+
+/* Barras de porcentaje */
+.bars { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 9px; }
+.bars li { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 2fr) 64px; align-items: center; gap: 12px; font-size: .92rem; }
+.bars i { position: relative; display: block; height: 10px; border-radius: 999px; background: var(--blue-100); overflow: hidden; }
+.bars i::after { content: ""; position: absolute; inset: 0 auto 0 0; width: calc(var(--v) * 1%); border-radius: inherit; background: var(--navy-800); }
+.bars b { text-align: right; color: var(--navy-900); white-space: nowrap; }
+
+.market { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
+.market .tools-title:first-child { margin-top: 0; }
+.niche { margin-top: 10px; padding: 14px 18px; border-radius: 12px; background: var(--bg-alt); border: 1px solid var(--line); font-size: .93rem; }
+.niche p { margin: 0 0 6px; }
+.niche p:last-child { margin-bottom: 0; }
+.tam { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+.tam li { display: grid; grid-template-columns: 136px minmax(0, 1fr); align-items: center; gap: 12px; font-size: .9rem; }
+.tam b { white-space: nowrap; padding: 8px 10px; border-radius: 10px; background: var(--navy-800); color: #fff; text-align: center; font-size: .9rem; }
+.tam li:nth-child(2) b { background: var(--navy-700); margin-left: 8px; }
+.tam li:nth-child(3) b { background: var(--gold-500); color: var(--navy-900); margin-left: 16px; }
+
+/* Lienzo del cliente (antes / después) */
+.vp { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; animation: fadeUp .35s ease both; }
+.vp[hidden] { display: none; }
+.vp-col { display: grid; gap: 10px; align-content: start; }
+.vp-side { margin: 0; font-weight: 700; color: var(--navy-900); font-size: .8rem; text-transform: uppercase; letter-spacing: .8px; }
+.vp-box { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-alt); }
+.vp-box h4 { margin: 0 0 6px; font-size: .8rem; text-transform: uppercase; letter-spacing: .8px; color: var(--navy-800); }
+.vp-box ul { margin: 0; padding-left: 1.05em; font-size: .88rem; line-height: 1.45; }
+.vp-box p { margin: 0; font-size: .9rem; }
+.vp-box--sol { background: var(--gold-100); border-color: #ecdcae; }
+.vp .is-new::after, .is-new-inline::after { content: "nuevo"; margin-left: 6px; padding: 0 7px; border-radius: 999px; background: var(--success-bg); color: var(--success); font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .4px; vertical-align: 1px; }
+.vp mark { background: var(--success-bg); color: inherit; padding: 0 2px; border-radius: 4px; }
+
+/* Experimentos */
+.exp-panel { flex: 1; padding: 20px 24px; border-radius: var(--radius); background: var(--blue-50); border-left: 3px solid var(--blue-500); animation: fadeUp .35s ease both; }
+.exp-panel[hidden] { display: none; }
+.exp-dl { margin: 12px 0 0; display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px 16px; font-size: .94rem; line-height: 1.5; }
+.exp-dl dt { font-weight: 700; color: var(--navy-900); }
+.exp-dl dd { margin: 0; }
+.verdict { display: inline-block; padding: 3px 12px; border-radius: 999px; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; }
+.verdict--ok { background: var(--success-bg); color: var(--success); }
+.verdict--mid { background: var(--warn-bg); color: var(--warn); }
+.verdict--todo { background: var(--blue-100); color: var(--navy-700); }
+
+/* Entrevistas anónimas */
+.interviews { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.iv { padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; background: #fff; display: flex; flex-direction: column; }
+.iv-code { margin: 0; font-family: var(--font-serif); font-size: 1.6rem; font-weight: 700; color: var(--navy-800); line-height: 1; }
+.iv-who { margin: 4px 0 10px; color: var(--muted); font-size: .85rem; }
+.iv-who em { color: var(--navy-700); font-style: normal; font-weight: 600; }
+.iv ul { margin: 0 0 10px; padding-left: 1.05em; font-size: .9rem; line-height: 1.45; }
+.iv li { margin: 3px 0; }
+.iv-did { margin: auto 0 0; padding-top: 10px; border-top: 1px dashed var(--line); font-size: .86rem; }
+
+/* Fase 4 */
+.hyps { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.hyps li { padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: #fff; line-height: 1.5; }
+.hyps .verdict { float: right; margin: 0 0 6px 12px; }
+.hyps strong { color: var(--navy-900); }
+.hyps em { display: block; margin-top: 4px; color: var(--muted); font-style: normal; font-size: .9rem; }
+
+.pmv { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pmv-card { margin: 0; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; display: flex; flex-direction: column; gap: 10px; }
+.pmv-card--wide { grid-column: 1 / -1; }
+.pmv-pics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.pmv-card img { display: block; width: 100%; height: 180px; object-fit: cover; border-radius: 8px; background: var(--bg-alt); }
+.pmv-card--wide img { height: 260px; }
+.pmv-card a { display: block; border-radius: 8px; }
+.pmv-card a:focus-visible { outline: 2px solid var(--blue-500); outline-offset: 2px; }
+.pmv-card figcaption, .pmv-card p { margin: 0; font-size: .9rem; line-height: 1.45; }
+.pmv-card--text { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; background: var(--bg-alt); }
+.pmv-card--text p { flex: 1 1 320px; }
+.pmv-card--text .btn-source { flex: none; }
+
+.funnels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-bottom: 14px; }
+.funnel .tools-title { margin: 0 0 8px; }
+.funnel ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.funnel li { position: relative; padding: 8px 12px; border-radius: 8px; background: var(--blue-100); font-size: .9rem; overflow: hidden; z-index: 0; }
+.funnel li::before { content: ""; position: absolute; inset: 0 auto 0 0; width: max(calc(var(--v) * 1%), 6px); background: var(--navy-800); opacity: .14; z-index: -1; }
+.funnel b { color: var(--navy-900); margin-right: 4px; }
+.funnel-note { margin: 6px 0 0; color: var(--muted); font-size: .85rem; }
+
+.decision { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.decision-opt { display: grid; padding: 12px 20px; border-radius: 12px; border: 1px dashed var(--line); color: var(--muted); }
+.decision-opt b { font-size: 1.05rem; color: var(--muted); }
+.decision-opt span { font-size: .85rem; }
+.decision-opt.is-chosen { border: 1px solid var(--navy-800); background: var(--navy-800); color: #c9d6ea; box-shadow: var(--shadow); }
+.decision-opt.is-chosen b { color: #fff; }
+.motivo-top--list { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+
+.cv.is-changed h4 .cv-btn::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 50%; background: var(--gold-500); vertical-align: 1px; }
+
+@media (max-width: 960px) {
+  .market, .interviews { grid-template-columns: minmax(0, 1fr); }
+  .pmv { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .porter { grid-template-columns: minmax(0, 1fr); grid-template-areas: "rival" "nuevos" "sust" "prov" "cli"; }
+  .porter-btn { min-height: 0; grid-template-columns: minmax(0, 1fr) auto; justify-items: start; text-align: left; }
+  .dafo, .vp, .funnels { grid-template-columns: minmax(0, 1fr); }
+  .exp-panel { padding: 16px 18px; }
+  .exp-dl { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .exp-dl dd { margin-bottom: 8px; }
+  .bars li { grid-template-columns: minmax(0, 1fr) 56px; }
+  .bars i { grid-column: 1 / -1; grid-row: 2; }
+  .pmv, .pmv-pics { grid-template-columns: minmax(0, 1fr); }
+  .pmv-card--wide img { height: 200px; }
+  .hyps .verdict { float: none; display: table; margin: 0 0 6px; }
+}
+
+/* Saltar entre las fases del plan de empresa */
+.phase-nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+.phase-nav a { padding: 5px 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--navy-800); font-size: .85rem; font-weight: 600; text-decoration: none; transition: border-color .2s, background .2s; }
+.phase-nav a:hover { border-color: var(--blue-500); }
+.phase-nav a:focus-visible { outline: 2px solid var(--blue-500); outline-offset: 2px; }
+.phase-nav a[aria-current] { background: var(--navy-800); border-color: var(--navy-800); color: #fff; }
